@@ -83,11 +83,11 @@ La modulation du signal radiofréquence est réalisée par une modulation de typ
 <br> Principe de la modulation ASK :
                <br> • Bit logique 1 : état CTRL Haut, la porteuse RF est transmise vers la sortie active.
                <br> • Bit logique 0 : état CTRL Bas, la porteuse RF est bloquée.
-<br>Le modulateur (U2) reçoit :
+<br><br>Le modulateur (U2) reçoit :
                <br> 1. la Porteuse_RFC à 868,6 MHz sur son port commun RFC ;
                <br> 2. le signal de commande numérique UART_RX appliqué sur la broche CTRL.
                <br> 3. Une alimentation +2,5 V
-<br>Le composant comporte les ports RF suivants :
+<br><br>Le composant comporte les ports RF suivants :
                <br> • RFC : port RF commun d'entrée ;
                <br> • RF1 : sortie RF active connectée au connecteur coaxial de sortie J4 (RF1) ;
                <br> • RF2 : sortie RF secondaire terminée par la résistance R2 (50 Ω) donc à l’état bas.
