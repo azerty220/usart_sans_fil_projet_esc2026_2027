@@ -69,17 +69,34 @@ La génération de la porteuse radiofréquence est assurée par le composant ADF
 
 <br>L’ADF4350 est un synthétiseur de fréquence large bande intégrant un VCO interne capable de fonctionner dans une plage allant de 137,5 MHz à 4,4 GHz. Le VCO interne opère dans une plage comprise entre 2,2 GHz et 4,4 GHz, garantissant de bonnes performances en termes de bruit de phase. Pour générer des fréquences plus basses, le composant intègre un diviseur de sortie programmable.
 <br>La PLL verrouille le VCO interne autour de 3,472 GHz. Une fois la boucle stabilisée, le signal est divisé par 4 grâce au diviseur de sortie interne, permettant d’obtenir une porteuse stable. Les sorties différentielles (RF_OUT_A+ et RF_OUT_A-) entrent dans un réseau de filtrage et d’adaptation LC composé de L3, L2, L1, C3, C2 et C4 pour délivrer le signal Porteuse_RFC.
-![Schéma PCB ASK Mod](images/ModASK_Schematic_PCB.png)
+![Schéma Balun](images/ModASK_Balun.png)
 <br>Pour le balun, les valeurs des inductances et des capacités sont données dans la datasheet du composant ADF4350.
 
 <br>La sortie CPOUT / VTUNE alimente un filtre de boucle externe composé des condensateurs C5, C6, C7 et des résistances R8, R9, dont la tension de sortie pilote directement le VCO. Les valeurs des résistances et des capacités sont calculés à partir de nos contraintes par le logiciel ADIsimPLL donné dans la datasheet, voici la structure du filtre de boucle : 
-![Schéma Cpout/Vtune](images/ModASK_Schematic_PCB.png)
+![Schéma Cpout/Vtune](images/ModASK_Vtune_Cpout.png)
 <br>Le courant de la pompe de charge est défini par la résistance R3 (5,1 kΩ) connectée à la broche RSET.
 <br>La sortie RF principale différentielle est issue des broches RFOUTA. La référence de fréquence est appliquée sur la broche REFIN. Les différentes alimentations du composant (AVDD, DVDD, SDVDD, VP, VVCO) disposent de condensateurs de découplage posés le plus proche possible de l’entrée que l’ADF4350. Le pad thermique exposé sous le boîtier (EP) est relié au plan de masse afin d’assurer une dissipation thermique correcte et une référence RF propre.
 
 ### 3- Modulation ASK
-<br>-> SMA vers le PCB amplificateur de puissance et filtrage
-<br> Vue d'ensemble du PCB
+La modulation du signal radiofréquence est réalisée par une modulation de type ASK (Amplitude Shift Keying), consistant à commuter l’amplitude de la porteuse RF en fonction de l’état logique du signal numérique. Dans cette architecture, la modulation ASK est implémentée à l’aide du commutateur RF grand bande ADG918BCPZ (U2), piloté directement par le signal UART_RX issu du microcontrôleur.
+![Schéma Switch](images/ModASK_ADG918.png)
+<br> Principe de la modulation ASK
+    <br>• Bit logique 1 : état CTRL Haut, la porteuse RF est transmise vers la sortie active.
+    <br>• Bit logique 0 : état CTRL Bas, la porteuse RF est bloquée.
+<br>Le modulateur (U2) reçoit :
+    <br>1. la Porteuse_RFC à 868,6 MHz sur son port commun RFC ;
+    <br>2. le signal de commande numérique UART_RX appliqué sur la broche CTRL.
+    <br>3. Une alimentation +2,5 V
+<br>Le composant comporte les ports RF suivants :
+    <br>• RFC : port RF commun d'entrée ;
+    <br>• RF1 : sortie RF active connectée au connecteur coaxial de sortie J4 (RF1) ;
+    <br>• RF2 : sortie RF secondaire terminée par la résistance R2 (50 Ω) donc à l’état bas.
+<br>Vers l'étape suivante : Le signal modulé issu du connecteur coaxial J4 (RF1) est acheminé vers le PCB d'amplification de puissance et de filtrage.
+<br>Le connecteur SMA garantit une adaptation en 50Ω, une large bande passante et une faible perte d’insertion. Il permet la connexion d’équipements de mesure RF, ainsi que la connexion aux autres sous-systèmes.
+<br>Entre le connecteur SMA et les blocs RF suivants, le signal est transmis par une ligne de transmission adaptée à 50 Ω, réalisée sous forme de micro-ruban ou de guide d’onde coplanaire (CPWG). Cette ligne est maintenue aussi courte que possible, correctement référencée à un plan de masse continu, afin de limiter les pertes et les réflexions.
+### 4- Vue d'ensemble du PCB
+![Schéma PCB](images/ModASK_PCB_KiCAD.png)
+![Vue PCB](images/ModASK_PCBr.jpeg)
 
 ## Bloc amplificateur de puissance et filtrage
 
