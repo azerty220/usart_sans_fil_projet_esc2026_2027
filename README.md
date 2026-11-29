@@ -67,6 +67,16 @@ La communication entre la carte microcontrôleur (Nucleo STM32) et le PCB RF est
 La génération de la porteuse radiofréquence est assurée par le composant ADF4350 (U1) d’Analog Devices. Ce circuit intègre un oscillateur commandé en tension (VCO) interne couvrant une large plage de fréquences, ainsi que l’ensemble des blocs nécessaires à la réalisation d’une PLL fractionnaire ou entière. 
 <br>La référence de fréquence (26MHz) est fournie par l’oscillateur à quartz Y1 (ECS-TXD-20CSMV-AC-260-AY-TR) connecté à l’entrée REFIN via le condensateur C24 (capacité bouchon de 1 nF). Dans cette application, l’ADF4350 est configuré pour fournir une porteuse à 868 MHz.
 
+<br>L’ADF4350 est un synthétiseur de fréquence large bande intégrant un VCO interne capable de fonctionner dans une plage allant de 137,5 MHz à 4,4 GHz. Le VCO interne opère dans une plage comprise entre 2,2 GHz et 4,4 GHz, garantissant de bonnes performances en termes de bruit de phase. Pour générer des fréquences plus basses, le composant intègre un diviseur de sortie programmable.
+<br>La PLL verrouille le VCO interne autour de 3,472 GHz. Une fois la boucle stabilisée, le signal est divisé par 4 grâce au diviseur de sortie interne, permettant d’obtenir une porteuse stable. Les sorties différentielles (RF_OUT_A+ et RF_OUT_A-) entrent dans un réseau de filtrage et d’adaptation LC composé de L3, L2, L1, C3, C2 et C4 pour délivrer le signal Porteuse_RFC.
+![Schéma PCB ASK Mod](images/ModASK_Schematic_PCB.png)
+<br>Pour le balun, les valeurs des inductances et des capacités sont données dans la datasheet du composant ADF4350.
+
+<br>La sortie CPOUT / VTUNE alimente un filtre de boucle externe composé des condensateurs C5, C6, C7 et des résistances R8, R9, dont la tension de sortie pilote directement le VCO. Les valeurs des résistances et des capacités sont calculés à partir de nos contraintes par le logiciel ADIsimPLL donné dans la datasheet, voici la structure du filtre de boucle : 
+![Schéma Cpout/Vtune](images/ModASK_Schematic_PCB.png)
+<br>Le courant de la pompe de charge est défini par la résistance R3 (5,1 kΩ) connectée à la broche RSET.
+<br>La sortie RF principale différentielle est issue des broches RFOUTA. La référence de fréquence est appliquée sur la broche REFIN. Les différentes alimentations du composant (AVDD, DVDD, SDVDD, VP, VVCO) disposent de condensateurs de découplage posés le plus proche possible de l’entrée que l’ADF4350. Le pad thermique exposé sous le boîtier (EP) est relié au plan de masse afin d’assurer une dissipation thermique correcte et une référence RF propre.
+
 ### 3- Modulation ASK
 <br>-> SMA vers le PCB amplificateur de puissance et filtrage
 <br> Vue d'ensemble du PCB
