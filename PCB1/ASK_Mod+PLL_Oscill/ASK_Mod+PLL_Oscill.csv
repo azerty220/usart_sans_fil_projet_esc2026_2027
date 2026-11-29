@@ -1,0 +1,27 @@
+Reference,Qty,Value,DNP,Exclude from BOM,Exclude from Board,Footprint,Datasheet
+C1,1,100 pF,,,,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,~
+"C2,C3",2,4 nF,,,,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,~
+C4,1,120 pF,,,,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,~
+C5,1,19.3 nF,,,,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,~
+C6,1,575 nF,,,,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,~
+C7,1,42.3 nF,,,,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,~
+"C8,C10,C12,C15,C17,C19,C21,C26,C27",9,10 pF,,,,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,~
+"C9,C11,C13,C23,C28",5,0.1 uF,,,,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,~
+"C14,C16,C18,C20,C25",5,100 nF,,,,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,~
+C22,1,1 uF,,,,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,~
+C24,1,1 nF,,,,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,~
+"H1,H2,H3,H4",4,MountingHole_Pad,Nein,Exclure de la Liste du Matériel,,MountingHole:MountingHole_3.2mm_M3_Pad,~
+"J1,J6",2,Conn_01x03,,,,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,~
+J2,1,Conn_01x05,,,,Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical,~
+J3,1,Conn_01x02,,,,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,~
+J4,1,Conn_Coaxial_Small,,,,Connector_Coaxial:SMA_Samtec_SMA-J-P-H-ST-EM1_EdgeMount,~
+"L1,L2",2,18 nH,,,,Inductor_SMD:L_0402_1005Metric_Pad0.77x0.64mm_HandSolder,~
+L3,1,68 nH,,,,Inductor_SMD:L_0402_1005Metric_Pad0.77x0.64mm_HandSolder,~
+"R1,R4,R5,R6,R7",5,10k,,,,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,~
+R2,1,50,,,,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,~
+R3,1,5.1 k,,,,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,~
+R8,1,122,,,,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,~
+R9,1,59.7,,,,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,~
+U1,1,ADF4350,,,,Package_CSP:LFCSP-32-1EP_5x5mm_P0.5mm_EP3.25x3.25mm,https://www.analog.com/media/en/technical-documentation/data-sheets/ADF4350.pdf
+U2,1,ADG918BCPZ,,,,Package_CSP:LFCSP-8-1EP_3x3mm_P0.5mm_EP1.45x1.74mm,https://www.analog.com/media/en/technical-documentation/data-sheets/ADG918_919.pdf
+Y1,1,ECS-TXO-20CSMV-AC-260-AY-TR,,,,Oscillator:Oscillator_SMD_SiT_PQFN-4Pin_2.0x1.6mm,https://ecsxtal.com/store/pdf/ECS-TXO-20CSMV-AC.pdf
