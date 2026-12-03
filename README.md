@@ -197,8 +197,24 @@ L'alimentation des deux broches **VPOS** de l'AD8313 passe par les résistances 
 
 La sortie **VOUT** est reliée à **VSET** par une résistance de **0 Ω (R4)** et traverse une résistance de protection **Rprot1 (500 Ω)** avant d'atteindre le connecteur J3.
 
+
 Une résistance **RL1 (1 MΩ)** est également connectée entre la sortie et la masse.
 
 Ce connecteur facilite l'intégration du démodulateur avec les autres blocs du système de communication.
 Voici sa visualisation en 3D 
 ![Schéma 3D](images/PCB_demod_3D.png)
+
+## Création du PCB commun :
+
+Le but est de regrouper tous les pcbs précédents ; modulation, démodulation, LNA, PA, Switch, Antenne, Filtrages. 
+Une première version a été faite, afin de rendre le tout compact, d'enlever les liaisons par câble BNC. 
+Les alimentations des différents PCBs ont été mise en commun, avec un connecteur amenant les trois tensions utilisées : 2.5V, 3.3V, 5V. Un connecteur permet de connecter notre PCB à la carte stm qui enverra le signal ou traitera le signal reçu. 
+
+Schématique : 
+
+
+Routage : 
+
+
+Dimension du PCB : 
+
