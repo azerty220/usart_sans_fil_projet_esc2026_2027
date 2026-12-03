@@ -255,10 +255,13 @@ Nous ajoutons aussi, sur cette nouvelle version, un solder-bridge lié à un por
 
 ##### Schématique globale :
 
-
+![Last Schématique](images/schem2.png)
 
 ##### Routage : 
 
+![Last Routage](images/routage2.png)
+
+![Visualisation Dernier PCB](images/visu2.png)
 
 ##### Dimension PCB :
 
