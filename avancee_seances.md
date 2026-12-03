@@ -112,7 +112,7 @@ Avoir soudé le PCB et avoir effectué les tests afin de pouvoir modifié le rou
 
 * Test du PCB de modulation
 * Tri du git
-* Finitions sur la version 2 du PCB commun 
+* Finitions sur la version 2 du PCB commun
 * Avancement du Read-me
 
 
@@ -125,9 +125,12 @@ Avoir soudé le PCB et avoir effectué les tests afin de pouvoir modifié le rou
 
 
 
-**Séance 11 :** 
+**Séance 11 :**
 
 
 
-* 
+* Souder PCB : LNA, Démodulation, PA + filtrage
+* Test de ces PCB
+* Read-me complété
+* Création du rapport de projet à partir du read-me
 
