@@ -73,6 +73,7 @@ La génération de la porteuse radiofréquence est assurée par le composant ADF
 <br>Pour le balun, les valeurs des inductances et des capacités sont données dans la datasheet du composant ADF4350.
 
 <br>La sortie CPOUT / VTUNE alimente un filtre de boucle externe composé des condensateurs C5, C6, C7 et des résistances R8, R9, dont la tension de sortie pilote directement le VCO. Les valeurs des résistances et des capacités sont calculés à partir de nos contraintes par le logiciel ADIsimPLL donné dans la datasheet, voici la structure du filtre de boucle : 
+
 ![Schéma Cpout/Vtune](images/ModASK_Vtune_Cpout.png)
 <br>Le courant de la pompe de charge est défini par la résistance R3 (5,1 kΩ) connectée à la broche RSET.
 <br>La sortie RF principale différentielle est issue des broches RFOUTA. La référence de fréquence est appliquée sur la broche REFIN. Les différentes alimentations du composant (AVDD, DVDD, SDVDD, VP, VVCO) disposent de condensateurs de découplage posés le plus proche possible de l’entrée que l’ADF4350. Le pad thermique exposé sous le boîtier (EP) est relié au plan de masse afin d’assurer une dissipation thermique correcte et une référence RF propre.
