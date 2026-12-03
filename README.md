@@ -212,9 +212,17 @@ Les alimentations des différents PCBs ont été mise en commun, avec un connect
 
 Schématique : 
 
+![Schématique](images/schematoc_gros_pcb1.png)
 
 Routage : 
 
+![Routage](images/routage1.png)
+
+![Visualisation](images/visu1.png)
 
 Dimension du PCB : 
 
+4.88cm de diamètre
+
+Suite à cette version, nous avons décidé de faire une seconde version. 
+En effet, 
