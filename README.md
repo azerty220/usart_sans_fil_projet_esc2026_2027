@@ -219,27 +219,47 @@ Ce connecteur facilite l'intégration du démodulateur avec les autres blocs du 
 Voici sa visualisation en 3D 
 ![Schéma 3D](images/PCB_demod_3D.png)
 
+
 ## Création du PCB commun :
 
-Le but est de regrouper tous les pcbs précédents ; modulation, démodulation, LNA, PA, Switch, Antenne, Filtrages. 
-Une première version a été faite, afin de rendre le tout compact, d'enlever les liaisons par câble BNC. 
-Les alimentations des différents PCBs ont été mise en commun, avec un connecteur amenant les trois tensions utilisées : 2.5V, 3.3V, 5V. Un connecteur permet de connecter notre PCB à la carte stm qui enverra le signal ou traitera le signal reçu. 
+Le but est de regrouper tous les pcb précédents ; modulation, démodulation, LNA, PA, Switch, Antenne, Filtrages. 
 
-Schématique : 
+#### 1. Première version
+
+Une première version a été faite, afin de rendre le tout compact, d'enlever les liaisons par câble BNC. 
+Les alimentations des différents PCB ont été mise en commun, avec un connecteur amenant les trois tensions utilisées : 2.5V, 3.3V, 5V. Un connecteur permet de connecter notre PCB à la carte stm qui enverra le signal ou traitera le signal reçu. 
+
+##### Schématique : 
 
 ![Schématique](images/schematoc_gros_pcb1.png)
 
-Routage : 
+##### Routage : 
+
+Nous faisons attention à mettre le filtre en Pi en amont de l'antenne, au plus proche de l'antenne, et nous mettons des vias proches des pins de masse. 
 
 ![Routage](images/routage1.png)
 
 ![Visualisation](images/visu1.png)
 
-Dimension du PCB : 
+##### Dimension du PCB : 
 
 4.88cm de diamètre
 
+#### 2. Seconde version
+
 Suite à cette version, nous avons décidé de faire une seconde version. 
-En effet, 
+En effet, nous avons corrigé une empreinte qui était alors fausse. Nous avons ajouté une commande pour le switch qui était absente, qui rend ainsi la première version du PCB global caduque. Nous faisons attention à bien mettre des condensateurs de découplage, notamment sur ces nouvelles tensions de commande. 
+Nous améliorons également le PCB précédent, en introduisant un pont diviseur de tension de 3.3V à 2.5V au niveau de l'entrée du signal sur le PCB par la stm. En effet, les signaux générés par la carte ont une amplitude de 3.3V, donc cela évite de crée une fonction pour affaiblir leur amplitude en employant une solution hardware. 
+Dans cette nouvelle version, nous réorganisons le placement des composants afin d'avoir des lignes RF plus courtes. Nous ajoutons des LED au niveau des différents pins d'alimentation qui servent de voyants lumineux pour vérifier que la puissance est bien reçue. 
+Nous ajoutons aussi, sur cette nouvelle version, un solder-bridge lié à un port SMA afin de pouvoir choisir entre une entrée modulée par notre PCB, provenant d'une carte stm, et un signal RF introduit sur le port SMA. Nous plaçons le SMA en bord de carte, selon les composants que nous avons à notre disposition. 
+
+##### Schématique globale :
+
+
+
+##### Routage : 
+
+
+##### Dimension PCB :
 
 # Résultats et Conclusion
