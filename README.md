@@ -265,4 +265,6 @@ Nous ajoutons aussi, sur cette nouvelle version, un solder-bridge lié à un por
 
 ##### Dimension PCB :
 
+35mm x 75.5mm
+
 # Résultats et Conclusion
