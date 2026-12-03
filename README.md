@@ -226,7 +226,7 @@ Le but est de regrouper tous les pcb précédents ; modulation, démodulation, L
 
 #### 1. Première version
 
-Une première version a été faite, afin de rendre le tout compact, d'enlever les liaisons par câble BNC. 
+Une première version a été faite, afin de rendre le tout compact, d'enlever les liaisons par câble BNC. \\
 Les alimentations des différents PCB ont été mise en commun, avec un connecteur amenant les trois tensions utilisées : 2.5V, 3.3V, 5V. Un connecteur permet de connecter notre PCB à la carte stm qui enverra le signal ou traitera le signal reçu. 
 
 ##### Schématique : 
@@ -247,10 +247,10 @@ Nous faisons attention à mettre le filtre en Pi en amont de l'antenne, au plus 
 
 #### 2. Seconde version
 
-Suite à cette version, nous avons décidé de faire une seconde version. 
+Suite à cette version, nous avons décidé de faire une seconde version. \\
 En effet, nous avons corrigé une empreinte qui était alors fausse. Nous avons ajouté une commande pour le switch qui était absente, qui rend ainsi la première version du PCB global caduque. Nous faisons attention à bien mettre des condensateurs de découplage, notamment sur ces nouvelles tensions de commande. 
-Nous améliorons également le PCB précédent, en introduisant un pont diviseur de tension de 3.3V à 2.5V au niveau de l'entrée du signal sur le PCB par la stm. En effet, les signaux générés par la carte ont une amplitude de 3.3V, donc cela évite de crée une fonction pour affaiblir leur amplitude en employant une solution hardware. 
-Dans cette nouvelle version, nous réorganisons le placement des composants afin d'avoir des lignes RF plus courtes. Nous ajoutons des LED au niveau des différents pins d'alimentation qui servent de voyants lumineux pour vérifier que la puissance est bien reçue. 
+Nous améliorons également le PCB précédent, en introduisant un pont diviseur de tension de 3.3V à 2.5V au niveau de l'entrée du signal sur le PCB par la stm. En effet, les signaux générés par la carte ont une amplitude de 3.3V, donc cela évite de crée une fonction pour affaiblir leur amplitude en employant une solution hardware. \\
+Dans cette nouvelle version, nous réorganisons le placement des composants afin d'avoir des lignes RF plus courtes. Nous ajoutons des LED au niveau des différents pins d'alimentation qui servent de voyants lumineux pour vérifier que la puissance est bien reçue. \\
 Nous ajoutons aussi, sur cette nouvelle version, un solder-bridge lié à un port SMA afin de pouvoir choisir entre une entrée modulée par notre PCB, provenant d'une carte stm, et un signal RF introduit sur le port SMA. Nous plaçons le SMA en bord de carte, selon les composants que nous avons à notre disposition. 
 
 ##### Schématique globale :
