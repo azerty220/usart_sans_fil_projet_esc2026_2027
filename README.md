@@ -67,14 +67,14 @@ Cette partie décrit le fonctionnement des premiers bloc (Modulateur ASK et Osci
 
 La communication entre la carte microcontrôleur (Nucleo STM32) et le PCB RF est assurée par plusieurs connecteurs dédiés :
 ![PCB ASK Mod Connecteurs](images/ModASK_Connecteurs.png)
-• Connecteur d'interface SPI (J2) : regroupant les signaux de configuration SCK (horloge de communication), DATA (données de configuration), LE (validation du registre sélectionné) et CE (activation du composant), ainsi que la masse GND, permettant le paramétrage du synthétiseur de fréquence.
-• Connecteur de commande (J3) : acheminant le signal de commande UART_RX issu du microcontrôleur vers le modulateur ASK.
-• Connecteur d'alimentation (J6) : fournissant les tensions +3.3V, +2V5 (utiles pour alimenter l’ADF4350, ADG918 et l’oscillateur) et la référence de masse GND à la carte.
+- Connecteur d'interface SPI (J2) : regroupant les signaux de configuration SCK (horloge de communication), DATA (données de configuration), LE (validation du registre sélectionné) et CE (activation du composant), ainsi que la masse GND, permettant le paramétrage du synthétiseur de fréquence.
+- Connecteur de commande (J3) : acheminant le signal de commande UART_RX issu du microcontrôleur vers le modulateur ASK.
+- Connecteur d'alimentation (J6) : fournissant les tensions +3.3V, +2V5 (utiles pour alimenter l’ADF4350, ADG918 et l’oscillateur) et la référence de masse GND à la carte.
 
 <br>La configuration du synthétiseur de fréquence ADF4350 (U1) est réalisée via une interface série synchrone de type SPI. Cette interface permet notamment :
-   <br> • l’écriture des registres de configuration de la PLL
-   <br> • l’initialisation et la réinitialisation du composant
-   <br> • la reprogrammation dynamique de la fréquence de sortie.
+- l’écriture des registres de configuration de la PLL
+- l’initialisation et la réinitialisation du composant
+- la reprogrammation dynamique de la fréquence de sortie.
 
 ### 2- Génération de la porteuse
 
@@ -96,16 +96,16 @@ La génération de la porteuse radiofréquence est assurée par le composant ADF
 La modulation du signal radiofréquence est réalisée par une modulation de type ASK (Amplitude Shift Keying), consistant à commuter l’amplitude de la porteuse RF en fonction de l’état logique du signal numérique. Dans cette architecture, la modulation ASK est implémentée à l’aide du commutateur RF grand bande ADG918BCPZ (U2), piloté directement par le signal UART_RX issu du microcontrôleur.
 ![Schéma Switch](images/ModASK_ADG918.png)
 <br> Principe de la modulation ASK :
-               <br> • Bit logique 1 : état CTRL Haut, la porteuse RF est transmise vers la sortie active.
-               <br> • Bit logique 0 : état CTRL Bas, la porteuse RF est bloquée.
+- Bit logique 1 : état CTRL Haut, la porteuse RF est transmise vers la sortie active.
+- Bit logique 0 : état CTRL Bas, la porteuse RF est bloquée.
 <br><br>Le modulateur (U2) reçoit :
-               <br> 1. la Porteuse_RFC à 868,6 MHz sur son port commun RFC ;
-               <br> 2. le signal de commande numérique UART_RX appliqué sur la broche CTRL.
-               <br> 3. Une alimentation +2,5 V
+- 1. la Porteuse_RFC à 868,6 MHz sur son port commun RFC ;
+- 2. le signal de commande numérique UART_RX appliqué sur la broche CTRL.
+- 3. Une alimentation +2,5 V
 <br><br>Le composant comporte les ports RF suivants :
-               <br> • RFC : port RF commun d'entrée ;
-               <br> • RF1 : sortie RF active connectée au connecteur coaxial de sortie J4 (RF1) ;
-               <br> • RF2 : sortie RF secondaire terminée par la résistance R2 (50 Ω) donc à l’état bas.
+- RFC : port RF commun d'entrée ;
+- RF1 : sortie RF active connectée au connecteur coaxial de sortie J4 (RF1) ;
+- RF2 : sortie RF secondaire terminée par la résistance R2 (50 Ω) donc à l’état bas.
 <br>Vers l'étape suivante : Le signal modulé issu du connecteur coaxial J4 (RF1) est acheminé vers le PCB d'amplification de puissance et de filtrage.
 <br>Le connecteur SMA garantit une adaptation en 50Ω, une large bande passante et une faible perte d’insertion. Il permet la connexion d’équipements de mesure RF, ainsi que la connexion aux autres sous-systèmes.
 <br>Entre le connecteur SMA et les blocs RF suivants, le signal est transmis par une ligne de transmission adaptée à 50 Ω, réalisée sous forme de micro-ruban ou de guide d’onde coplanaire (CPWG). Cette ligne est maintenue aussi courte que possible, correctement référencée à un plan de masse continu, afin de limiter les pertes et les réflexions.
