@@ -114,7 +114,7 @@ La modulation du signal radiofréquence est réalisée par une modulation de typ
 ![Vue PCB](images/ModASK_PCBr.jpeg)
 ### 5- Tests du PCB
 Voici un schéma de principe expliquant notre façon de tester notre PCB : 
-![Schéma de principe test PCB](images/ModASK_testPCB.png)
+![Schéma de principe test PCB](images/modASK_sch_test.png)
 #### Vérifications préliminaires et mise sous tension :
 
 * **Tests de continuité :** Aucun court-circuit détecté sur la carte. Cependant, le pin LD ne fonctionne pas, le placement du via sur le pin n’a pas permis sa bonne retransmission.
