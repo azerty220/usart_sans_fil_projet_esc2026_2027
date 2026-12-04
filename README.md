@@ -113,7 +113,49 @@ La modulation du signal radiofréquence est réalisée par une modulation de typ
 ![Schéma PCB](images/ModASK_PCB_KiCAD.png)
 ![Vue PCB](images/ModASK_PCBr.jpeg)
 ### 5- Tests du PCB
-parler MUXOUT+soudure sèche+config registres et changement des capas/résistances pour bande passante PLL
+Voici un schéma de principe expliquant notre façon de tester notre PCB : 
+![Schéma de principe test PCB](images/ModASK_testPCB.png)
+#### 1. Vérifications préliminaires et mise sous tension
+
+* **Tests de continuité :** Aucun court-circuit détecté sur la carte. Cependant, le pin LD ne fonctionne pas, le placement du via sur le pin n’a pas permis sa bonne retransmission.
+* **Séquence d'alimentation :** Mise sous tension effectuée dans l'ordre suivant : masse (GND), 2,5 V, puis 3,3 V.
+* **Consommation électrique :** Courant mesuré entre 0,04 A et 0,09 A (40 à 90 mA), conforme aux attentes.
+
+#### 2. Tests fonctionnels de base
+
+* **Broche CE (Chip Enable) :** Tension mesurée à 3,3 V, confirmant le bon fonctionnement de la résistance de tirage (*pull-up*).
+* **Oscillateur et programmation :** Sortie du diviseur R (*R-divider*) mesurée à 26 MHz, validant l'oscillateur de référence et la communication SPI/programmation de la PLL.
+![Observations de LD (CH2) et du R-Divider (CH1)](images/ObservationsLDMUXOUT.png)
+  * *Observations de LD (CH2) et du R-Divider (CH1)*
+* **Pompe de charge :** Présence de la tension Vtune confirmant le bon fonctionnement de la sortie de la pompe de charge (CPout).
+
+#### 3. Configuration des registres et premiers essais RF
+
+* **Ajustement des diviseurs :** Correction du diviseur de sortie (*output divider*), initialement réglé sur 4 (selon la note d'application) pour la plage du VCO à 2,2 GHz. L'adaptation a nécessité le passage de la valeur entière (INT) du compteur N (*N-counter*) de 33 à 133.
+* **Premières mesures :** Observation initiale d'un pic à 1 GHz (-55 dBm) décalable par les paramètres, mais hors cible.
+* **Absence initiale de verrouillage :** Signal *Lock Detect* (LD) inférieur à 1 V, entraînant une coupure du signal de sortie lorsque la fonction *Mute* était active.
+* **Résolution de la fréquence cible :** Recalibrage des registres (notamment MOD et INT) permettant d'atteindre la fréquence souhaitée.
+
+#### 4. Défauts matériels identifiés et résolutions
+
+* **Problème n° 1 – Condensateurs du balun :** Valeurs inadaptées provoquant une faible puissance de sortie et des variations anormales lors du réglage de puissance dans les registres.
+  * **Résolution :** Remplacement manuel des condensateurs par les valeurs appropriées.
+* **Problème n° 2 – Instabilité de la porteuse :** Absence de porteuse stable due à une soudure sèche sur la résistance du filtre de boucle, entraînant une forte instabilité fréquentielle.
+  * **Résolution :** Reprise de la soudure.
+* **Problème n° 3 – Verrouillage et dynamique du filtre de boucle :** Lors de l'observation du *N-divider* sur MUXOUT, aucun signal n'apparaissait et la fréquence chutait à 600 MHz (fréquence minimale du VCO), laissant suspecter une mauvaise dynamique de charge/décharge sur Vtune.
+  * **Résolution :** Suite à l'élargissement de la bande passante du filtre de boucle (passant de 13 kHz à 21,2 kHz), la PLL se verrouille désormais correctement à 868 MHz.
+
+## 5. Conclusion
+
+La puissance délivrée en entrée par la PLL étant programmable de -4 dBm jusqu’à 5 dBm (avec une précision de ± 1 dB), lorsqu’on commande notre PCB pour fournir :
+
+* **5 dBm** en entrée, on reçoit sur l’analyseur **4,4 dBm** (0,6 dB d’erreur)
+* **2 dBm** en entrée, on reçoit sur l’analyseur **1,4 dBm** (0,6 dB d’erreur)
+* **-1 dBm** en entrée, on reçoit sur l’analyseur **-1,5 dBm** (0,5 dB d’erreur)
+
+En regardant la datasheet, on trouve que normalement autour de 868 MHz, le switch produit une perte par insertion de 0,7 dB. Les pertes induites par la chaîne RF (balun, piste, câble coaxial...) ne sont donc pas mesurables.
+
+Il est probable que la PLL délivre 1 dB de plus que celle commandée, ainsi les pertes induites par le switch seraient effectivement de 0,7 dB et celles par la chaîne RF seraient de 0,8 à 0,9 dB.
 
 ## Bloc amplificateur de puissance et filtrage
 
