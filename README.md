@@ -53,10 +53,10 @@ Dans un premier temps, nous avons découpé le système par fonctions : chaque b
 
 Le rôle principal de la chaîne d'émission, consiste à traiter les données numériques reçues par liaison UART, à générer une porteuse radiofréquence à 868 MHz (stabilisée par un oscillateur local à boucle à verrouillage de phase (PLL)), puis à appliquer une modulation d'amplitude de type ASK (Amplitude Shift Keying). Le signal ainsi modulé traverse ensuite un étage de filtrage avant d'être acheminé vers l'antenne.
     <br>Le développement de cette chaîne d'émission a été structuré autour de plusieurs objectifs clés :
-        <br> 1- Garantir l'intégrité et la fiabilité de la transmission des données numériques via l'interface UART.
-        <br> 2- Produire un signal porteur RF stable, propre et paramétrable.
-        <br> 3- Exécuter une modulation ASK fidèle aux trames de données à transmettre.
-        <br> 4- Filtrer efficacement le signal radiofréquence pour respecter les normes en vigueur avant son émission par l'antenne.
+- 1- Garantir l'intégrité et la fiabilité de la transmission des données numériques via l'interface UART.
+- 2- Produire un signal porteur RF stable, propre et paramétrable.
+- 3- Exécuter une modulation ASK fidèle aux trames de données à transmettre.
+- 4- Filtrer efficacement le signal radiofréquence pour respecter les normes en vigueur avant son émission par l'antenne.
 
 ## Bloc génération de la porteuse et modulation ASK
 
@@ -67,9 +67,9 @@ Cette partie décrit le fonctionnement des premiers bloc (Modulateur ASK et Osci
 
 La communication entre la carte microcontrôleur (Nucleo STM32) et le PCB RF est assurée par plusieurs connecteurs dédiés :
 ![PCB ASK Mod Connecteurs](images/ModASK_Connecteurs.png)
-    <br>• Connecteur d'interface SPI (J2) : regroupant les signaux de configuration SCK (horloge de communication), DATA (données de configuration), LE (validation du registre sélectionné) et CE (activation du composant), ainsi que la masse GND, permettant le paramétrage du synthétiseur de fréquence.
-    <br>• Connecteur de commande (J3) : acheminant le signal de commande UART_RX issu du microcontrôleur vers le modulateur ASK.
-   <br> • Connecteur d'alimentation (J6) : fournissant les tensions +3.3V, +2V5 (utiles pour alimenter l’ADF4350, ADG918 et l’oscillateur) et la référence de masse GND à la carte.
+• Connecteur d'interface SPI (J2) : regroupant les signaux de configuration SCK (horloge de communication), DATA (données de configuration), LE (validation du registre sélectionné) et CE (activation du composant), ainsi que la masse GND, permettant le paramétrage du synthétiseur de fréquence.
+• Connecteur de commande (J3) : acheminant le signal de commande UART_RX issu du microcontrôleur vers le modulateur ASK.
+• Connecteur d'alimentation (J6) : fournissant les tensions +3.3V, +2V5 (utiles pour alimenter l’ADF4350, ADG918 et l’oscillateur) et la référence de masse GND à la carte.
 
 <br>La configuration du synthétiseur de fréquence ADF4350 (U1) est réalisée via une interface série synchrone de type SPI. Cette interface permet notamment :
    <br> • l’écriture des registres de configuration de la PLL
