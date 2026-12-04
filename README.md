@@ -121,7 +121,7 @@ Voici un schéma de principe expliquant notre façon de tester notre PCB :
 * **Séquence d'alimentation :** Mise sous tension effectuée dans l'ordre suivant : masse (GND), 2,5 V, puis 3,3 V.
 * **Consommation électrique :** Courant mesuré entre 0,04 A et 0,09 A (40 à 90 mA), conforme aux attentes.
 
-#### 2. Tests fonctionnels de base
+#### Tests fonctionnels de base
 
 * **Broche CE (Chip Enable) :** Tension mesurée à 3,3 V, confirmant le bon fonctionnement de la résistance de tirage (*pull-up*).
 * **Oscillateur et programmation :** Sortie du diviseur R (*R-divider*) mesurée à 26 MHz, validant l'oscillateur de référence et la communication SPI/programmation de la PLL.
@@ -129,14 +129,14 @@ Voici un schéma de principe expliquant notre façon de tester notre PCB :
   * *Observations de LD (CH2) et du R-Divider (CH1)*
 * **Pompe de charge :** Présence de la tension Vtune confirmant le bon fonctionnement de la sortie de la pompe de charge (CPout).
 
-#### 3. Configuration des registres et premiers essais RF
+#### Configuration des registres et premiers essais RF
 
 * **Ajustement des diviseurs :** Correction du diviseur de sortie (*output divider*), initialement réglé sur 4 (selon la note d'application) pour la plage du VCO à 2,2 GHz. L'adaptation a nécessité le passage de la valeur entière (INT) du compteur N (*N-counter*) de 33 à 133.
 * **Premières mesures :** Observation initiale d'un pic à 1 GHz (-55 dBm) décalable par les paramètres, mais hors cible.
 * **Absence initiale de verrouillage :** Signal *Lock Detect* (LD) inférieur à 1 V, entraînant une coupure du signal de sortie lorsque la fonction *Mute* était active.
 * **Résolution de la fréquence cible :** Recalibrage des registres (notamment MOD et INT) permettant d'atteindre la fréquence souhaitée.
 
-#### 4. Défauts matériels identifiés et résolutions
+#### Défauts matériels identifiés et résolutions
 
 * **Problème n° 1 – Condensateurs du balun :** Valeurs inadaptées provoquant une faible puissance de sortie et des variations anormales lors du réglage de puissance dans les registres.
   * **Résolution :** Remplacement manuel des condensateurs par les valeurs appropriées.
@@ -145,7 +145,7 @@ Voici un schéma de principe expliquant notre façon de tester notre PCB :
 * **Problème n° 3 – Verrouillage et dynamique du filtre de boucle :** Lors de l'observation du *N-divider* sur MUXOUT, aucun signal n'apparaissait et la fréquence chutait à 600 MHz (fréquence minimale du VCO), laissant suspecter une mauvaise dynamique de charge/décharge sur Vtune.
   * **Résolution :** Suite à l'élargissement de la bande passante du filtre de boucle (passant de 13 kHz à 21,2 kHz), la PLL se verrouille désormais correctement à 868 MHz.
 
-## 5. Conclusion
+#### Conclusion des tests
 
 La puissance délivrée en entrée par la PLL étant programmable de -4 dBm jusqu’à 5 dBm (avec une précision de ± 1 dB), lorsqu’on commande notre PCB pour fournir :
 
