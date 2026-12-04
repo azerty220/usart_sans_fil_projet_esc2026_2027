@@ -113,7 +113,7 @@ La modulation du signal radiofréquence est réalisée par une modulation de typ
 ![Schéma PCB](images/ModASK_PCB_KiCAD.png)
 ![Vue PCB](images/ModASK_PCBr.jpeg)
 ### 5- Tests du PCB
-parler MUXOUT+config registres et changement des capas/résistances pour bande passante PLL
+parler MUXOUT+soudure sèche+config registres et changement des capas/résistances pour bande passante PLL
 
 ## Bloc amplificateur de puissance et filtrage
 
