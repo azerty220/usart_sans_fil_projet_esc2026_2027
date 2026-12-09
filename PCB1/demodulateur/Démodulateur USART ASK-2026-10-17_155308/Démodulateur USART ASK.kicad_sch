@@ -1230,7 +1230,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "08ee3c44-0fb3-41ea-9ed6-aac4b42a030b")
-		(property "Reference" "#PWR067"
+		(property "Reference" "#PWR066"
 			(at 119.38 41.91 0)
 			(effects
 				(font
@@ -1278,9 +1278,9 @@
 			(uuid "7b819537-016e-40e6-82bf-ac7c360fd811")
 		)
 		(instances
-			(project "Démodulateur USART ASK"
+			(project "gros_pcb_commun"
 				(path "/76074578-7479-44e4-aae5-03319eb4cd87/ca14d6bf-a943-4d46-b7a9-fa4078108804"
-					(reference "#PWR067")
+					(reference "#PWR066")
 					(unit 1)
 				)
 			)
@@ -1302,7 +1302,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0d294b0a-baf0-4689-b491-df931871b375")
-		(property "Reference" "#PWR069"
+		(property "Reference" "#PWR068"
 			(at 134.62 96.52 0)
 			(effects
 				(font
@@ -1350,9 +1350,9 @@
 			(uuid "6fdea2dd-e0f5-4e59-8931-e822594d0a29")
 		)
 		(instances
-			(project "Démodulateur USART ASK"
+			(project "gros_pcb_commun"
 				(path "/76074578-7479-44e4-aae5-03319eb4cd87/ca14d6bf-a943-4d46-b7a9-fa4078108804"
-					(reference "#PWR069")
+					(reference "#PWR068")
 					(unit 1)
 				)
 			)
@@ -1374,7 +1374,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0e6218f6-5082-488e-94a5-08bd7871e47d")
-		(property "Reference" "C40"
+		(property "Reference" "C38"
 			(at 102.87 63.5 90)
 			(effects
 				(font
@@ -1424,9 +1424,9 @@
 			(uuid "30ca6319-87fa-4b43-88b5-f869447f536a")
 		)
 		(instances
-			(project "Démodulateur USART ASK"
+			(project "gros_pcb_commun"
 				(path "/76074578-7479-44e4-aae5-03319eb4cd87/ca14d6bf-a943-4d46-b7a9-fa4078108804"
-					(reference "C40")
+					(reference "C38")
 					(unit 1)
 				)
 			)
@@ -1503,6 +1503,12 @@
 					(unit 1)
 				)
 			)
+			(project "Démodulateur USART ASK"
+				(path "/d941714e-3649-4f35-95c2-a1099436473b"
+					(reference "#PWR?")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -1570,6 +1576,12 @@
 					(unit 1)
 				)
 			)
+			(project "Démodulateur USART ASK"
+				(path "/d941714e-3649-4f35-95c2-a1099436473b"
+					(reference "#PWR?")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -1583,7 +1595,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4ac15e0a-a210-48b6-8f96-6c7f9a542c05")
-		(property "Reference" "R17"
+		(property "Reference" "R15"
 			(at 160.02 52.07 90)
 			(effects
 				(font
@@ -1633,9 +1645,9 @@
 			(uuid "0d9df480-a800-4d5a-9cfc-6ea3df1a4da1")
 		)
 		(instances
-			(project "Démodulateur USART ASK"
+			(project "gros_pcb_commun"
 				(path "/76074578-7479-44e4-aae5-03319eb4cd87/ca14d6bf-a943-4d46-b7a9-fa4078108804"
-					(reference "R17")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -1657,7 +1669,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4ddfebfb-4155-46c0-a9ff-06c8fcd1b498")
-		(property "Reference" "C42"
+		(property "Reference" "C40"
 			(at 123.19 50.7999 0)
 			(effects
 				(font
@@ -1709,9 +1721,9 @@
 			(uuid "b43b3e3a-9d4c-46fe-9d62-fb9942977bdc")
 		)
 		(instances
-			(project "Démodulateur USART ASK"
+			(project "gros_pcb_commun"
 				(path "/76074578-7479-44e4-aae5-03319eb4cd87/ca14d6bf-a943-4d46-b7a9-fa4078108804"
-					(reference "C42")
+					(reference "C40")
 					(unit 1)
 				)
 			)
@@ -1733,7 +1745,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5d4178d8-3908-4348-93ac-79675ea66264")
-		(property "Reference" "#FLG07"
+		(property "Reference" "#FLG05"
 			(at 139.065 62.23 0)
 			(effects
 				(font
@@ -1782,9 +1794,9 @@
 			(uuid "9598b949-ac4f-4b4d-bf81-0e1b3f774267")
 		)
 		(instances
-			(project "Démodulateur USART ASK"
+			(project "gros_pcb_commun"
 				(path "/76074578-7479-44e4-aae5-03319eb4cd87/ca14d6bf-a943-4d46-b7a9-fa4078108804"
-					(reference "#FLG07")
+					(reference "#FLG05")
 					(unit 1)
 				)
 			)
@@ -1806,7 +1818,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "67d6a2df-8756-467a-ae78-e4d4e3056369")
-		(property "Reference" "#PWR066"
+		(property "Reference" "#PWR064"
 			(at 96.52 88.9 0)
 			(effects
 				(font
@@ -1854,9 +1866,9 @@
 			(uuid "45f28d55-1c7e-404e-93d5-f3797eca4793")
 		)
 		(instances
-			(project "Démodulateur USART ASK"
+			(project "gros_pcb_commun"
 				(path "/76074578-7479-44e4-aae5-03319eb4cd87/ca14d6bf-a943-4d46-b7a9-fa4078108804"
-					(reference "#PWR066")
+					(reference "#PWR064")
 					(unit 1)
 				)
 			)
@@ -1878,7 +1890,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "704a403e-8a69-4005-8845-d47ea05d2dcb")
-		(property "Reference" "#PWR071"
+		(property "Reference" "#PWR070"
 			(at 167.64 91.44 0)
 			(effects
 				(font
@@ -1926,9 +1938,9 @@
 			(uuid "2a3c2836-fd29-40db-a0a4-6a4a158fa3cd")
 		)
 		(instances
-			(project "Démodulateur USART ASK"
+			(project "gros_pcb_commun"
 				(path "/76074578-7479-44e4-aae5-03319eb4cd87/ca14d6bf-a943-4d46-b7a9-fa4078108804"
-					(reference "#PWR071")
+					(reference "#PWR070")
 					(unit 1)
 				)
 			)
@@ -1951,7 +1963,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "861dcf74-cb59-46c8-bbfd-18a1d4e9c45f")
-		(property "Reference" "C43"
+		(property "Reference" "C41"
 			(at 149.86 50.7999 0)
 			(effects
 				(font
@@ -2003,9 +2015,9 @@
 			(uuid "867fb20c-b6ca-4bd3-83d4-905259938784")
 		)
 		(instances
-			(project "Démodulateur USART ASK"
+			(project "gros_pcb_commun"
 				(path "/76074578-7479-44e4-aae5-03319eb4cd87/ca14d6bf-a943-4d46-b7a9-fa4078108804"
-					(reference "C43")
+					(reference "C41")
 					(unit 1)
 				)
 			)
@@ -2027,7 +2039,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "8bac05eb-aa80-43d9-8d8f-72c611cfe950")
-		(property "Reference" "C41"
+		(property "Reference" "C39"
 			(at 102.87 87.63 90)
 			(effects
 				(font
@@ -2077,9 +2089,9 @@
 			(uuid "fb447062-1559-4b5e-8fe6-7a0d0a41b703")
 		)
 		(instances
-			(project "Démodulateur USART ASK"
+			(project "gros_pcb_commun"
 				(path "/76074578-7479-44e4-aae5-03319eb4cd87/ca14d6bf-a943-4d46-b7a9-fa4078108804"
-					(reference "C41")
+					(reference "C39")
 					(unit 1)
 				)
 			)
@@ -2151,7 +2163,7 @@
 			(uuid "9db83257-394c-464d-b2fc-f424386aea8d")
 		)
 		(instances
-			(project "Démodulateur USART ASK"
+			(project "gros_pcb_commun"
 				(path "/76074578-7479-44e4-aae5-03319eb4cd87/ca14d6bf-a943-4d46-b7a9-fa4078108804"
 					(reference "Rprot1")
 					(unit 1)
@@ -2175,7 +2187,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a81fb879-304e-43ce-9198-59d78d2bb906")
-		(property "Reference" "#PWR068"
+		(property "Reference" "#PWR067"
 			(at 115.57 82.55 0)
 			(effects
 				(font
@@ -2224,9 +2236,9 @@
 			(uuid "91aba9f2-6c72-4648-931b-19bf49a8db68")
 		)
 		(instances
-			(project "Démodulateur USART ASK"
+			(project "gros_pcb_commun"
 				(path "/76074578-7479-44e4-aae5-03319eb4cd87/ca14d6bf-a943-4d46-b7a9-fa4078108804"
-					(reference "#PWR068")
+					(reference "#PWR067")
 					(unit 1)
 				)
 			)
@@ -2247,7 +2259,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "b840342a-19f0-4ba8-af40-14f939d47f54")
-		(property "Reference" "R14"
+		(property "Reference" "R13"
 			(at 109.22 60.452 90)
 			(effects
 				(font
@@ -2297,9 +2309,9 @@
 			(uuid "01f17b53-4263-4d26-a24f-13042e20119a")
 		)
 		(instances
-			(project "Démodulateur USART ASK"
+			(project "gros_pcb_commun"
 				(path "/76074578-7479-44e4-aae5-03319eb4cd87/ca14d6bf-a943-4d46-b7a9-fa4078108804"
-					(reference "R14")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -2321,7 +2333,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b8e9c47f-9c58-452e-aac1-a75af9ff22cb")
-		(property "Reference" "#PWR070"
+		(property "Reference" "#PWR069"
 			(at 146.05 41.91 0)
 			(effects
 				(font
@@ -2369,9 +2381,9 @@
 			(uuid "375bbb08-dcd5-4e2d-aaf7-ab18abb091ef")
 		)
 		(instances
-			(project "Démodulateur USART ASK"
+			(project "gros_pcb_commun"
 				(path "/76074578-7479-44e4-aae5-03319eb4cd87/ca14d6bf-a943-4d46-b7a9-fa4078108804"
-					(reference "#PWR070")
+					(reference "#PWR069")
 					(unit 1)
 				)
 			)
@@ -2393,7 +2405,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d0746f09-943c-49bd-b9c9-08b2020fe58a")
-		(property "Reference" "#FLG06"
+		(property "Reference" "#FLG04"
 			(at 130.175 62.23 0)
 			(effects
 				(font
@@ -2442,9 +2454,9 @@
 			(uuid "84b04a5e-e770-4b76-bde3-9e6205865f52")
 		)
 		(instances
-			(project "Démodulateur USART ASK"
+			(project "gros_pcb_commun"
 				(path "/76074578-7479-44e4-aae5-03319eb4cd87/ca14d6bf-a943-4d46-b7a9-fa4078108804"
-					(reference "#FLG06")
+					(reference "#FLG04")
 					(unit 1)
 				)
 			)
@@ -2466,7 +2478,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e1fa44be-80e5-4db5-89fa-bb2f1442b43f")
-		(property "Reference" "R15"
+		(property "Reference" "R14"
 			(at 115.57 74.9299 0)
 			(effects
 				(font
@@ -2518,9 +2530,9 @@
 			(uuid "c0e722ab-3a03-4a19-88ca-2b131fd19a47")
 		)
 		(instances
-			(project "Démodulateur USART ASK"
+			(project "gros_pcb_commun"
 				(path "/76074578-7479-44e4-aae5-03319eb4cd87/ca14d6bf-a943-4d46-b7a9-fa4078108804"
-					(reference "R15")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -2542,7 +2554,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e89ad16b-2478-4058-9c5b-9ce40badcdf3")
-		(property "Reference" "U5"
+		(property "Reference" "U4"
 			(at 136.7633 90.17 0)
 			(effects
 				(font
@@ -2612,9 +2624,9 @@
 			(uuid "027f529c-4a98-4cdd-bc5b-476d7cbe82e6")
 		)
 		(instances
-			(project "Démodulateur USART ASK"
+			(project "gros_pcb_commun"
 				(path "/76074578-7479-44e4-aae5-03319eb4cd87/ca14d6bf-a943-4d46-b7a9-fa4078108804"
-					(reference "U5")
+					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -2688,7 +2700,7 @@
 			(uuid "df0a6ceb-5159-4b05-8be9-5ce6c8b8d32d")
 		)
 		(instances
-			(project "Démodulateur USART ASK"
+			(project "gros_pcb_commun"
 				(path "/76074578-7479-44e4-aae5-03319eb4cd87/ca14d6bf-a943-4d46-b7a9-fa4078108804"
 					(reference "RL1")
 					(unit 1)
@@ -2702,4 +2714,10 @@
 			)
 		)
 	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
 )

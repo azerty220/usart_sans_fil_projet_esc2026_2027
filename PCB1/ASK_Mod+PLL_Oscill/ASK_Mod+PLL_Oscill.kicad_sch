@@ -5710,7 +5710,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "0059a8eb-b5bb-40be-9dd0-43641b868a57")
-		(property "Reference" "R3"
+		(property "Reference" "R4"
 			(at 125.984 107.696 90)
 			(effects
 				(font
@@ -5768,6 +5768,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "R4")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -5779,7 +5785,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "01b25ac6-02da-4cf3-8919-32bc08c0a5cf")
-		(property "Reference" "C16"
+		(property "Reference" "C9"
 			(at 65.786 91.948 90)
 			(effects
 				(font
@@ -5837,6 +5843,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "C9")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -5849,7 +5861,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "01e14b5c-bdf8-4797-9f39-e16793d2810b")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR010"
 			(at 21.59 74.93 0)
 			(effects
 				(font
@@ -5904,6 +5916,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#PWR010")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -5915,7 +5933,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "045c0ac4-9d66-4568-9ecc-4d23966ab280")
-		(property "Reference" "R4"
+		(property "Reference" "R5"
 			(at 132.334 70.866 0)
 			(effects
 				(font
@@ -5973,6 +5991,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "R5")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -5985,7 +6009,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "04a7565b-dc42-4210-a29c-f85340e47721")
-		(property "Reference" "#FLG02"
+		(property "Reference" "#FLG03"
 			(at 241.935 52.07 0)
 			(effects
 				(font
@@ -6040,6 +6064,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#FLG03")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -6052,7 +6082,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0570c96a-8c3f-47bb-b341-83a11d33ffee")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR026"
 			(at 71.12 46.99 0)
 			(effects
 				(font
@@ -6106,6 +6136,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#PWR026")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -6117,7 +6153,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "0658941d-4bac-4be9-a77f-189aec7479fd")
-		(property "Reference" "C11"
+		(property "Reference" "C18"
 			(at 87.63 152.146 90)
 			(effects
 				(font
@@ -6175,6 +6211,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "C18")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -6186,7 +6228,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "06d9ae6a-2987-48d0-87a7-db6891807243")
-		(property "Reference" "C23"
+		(property "Reference" "C14"
 			(at 79.756 34.29 0)
 			(effects
 				(font
@@ -6244,6 +6286,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "C14")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -6255,7 +6303,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "08f21e0a-3c82-4b48-bc21-a3e6c7e68413")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR035"
 			(at 134.62 87.63 0)
 			(effects
 				(font
@@ -6310,6 +6358,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#PWR035")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -6321,7 +6375,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "09714945-f1c7-43bf-a3a2-f56a2adfde50")
-		(property "Reference" "C13"
+		(property "Reference" "C20"
 			(at 86.868 170.18 90)
 			(effects
 				(font
@@ -6376,6 +6430,12 @@
 			(project "ASK_Mod+PLL_Oscill"
 				(path "/52b79e6b-a231-4f94-a2e8-c28e87ca94a5"
 					(reference "C13")
+					(unit 1)
+				)
+			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "C20")
 					(unit 1)
 				)
 			)
@@ -6449,6 +6509,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "L2")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -6460,7 +6526,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "0daa920b-a1ed-4a56-a2b3-9f90a7f2afc3")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR030"
 			(at 100.33 163.83 0)
 			(effects
 				(font
@@ -6515,6 +6581,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#PWR030")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -6527,7 +6599,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0f1e052f-f81a-4cdd-a55c-8f484e288c82")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR018"
 			(at 40.64 138.43 0)
 			(effects
 				(font
@@ -6582,6 +6654,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#PWR018")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -6593,7 +6671,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "1d43185d-2f75-412b-bf3b-210af9322e34")
-		(property "Reference" "C27"
+		(property "Reference" "C5"
 			(at 45.466 159.004 90)
 			(effects
 				(font
@@ -6651,6 +6729,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "C5")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -6662,7 +6746,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "1dae7109-c294-4867-8696-6801f71b2398")
-		(property "Reference" "C24"
+		(property "Reference" "C21"
 			(at 132.588 25.146 90)
 			(effects
 				(font
@@ -6720,6 +6804,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "C21")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -6731,7 +6821,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "21c77383-9fec-46e3-8741-99bf91bc3cf2")
-		(property "Reference" "C20"
+		(property "Reference" "C11"
 			(at 65.786 114.808 90)
 			(effects
 				(font
@@ -6789,6 +6879,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "C11")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -6801,7 +6897,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "23b050a3-6903-45ff-944a-4a71612848f8")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR02"
 			(at 31.75 60.96 0)
 			(effects
 				(font
@@ -6856,6 +6952,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -6867,7 +6969,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "29e237b9-a18e-4f4c-bf80-00a20119fef9")
-		(property "Reference" "H2"
+		(property "Reference" "H7"
 			(at 256.54 140.9699 0)
 			(effects
 				(font
@@ -6922,6 +7024,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "H7")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -6933,7 +7041,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "2c9fbcce-925b-4d6b-a3e9-984e2aa3096e")
-		(property "Reference" "C10"
+		(property "Reference" "C17"
 			(at 88.646 138.684 90)
 			(effects
 				(font
@@ -6991,6 +7099,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "C17")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -7003,7 +7117,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2dbc38e1-79fb-488a-a134-76605c2114ed")
-		(property "Reference" "J2"
+		(property "Reference" "J4"
 			(at 21.59 31.75 0)
 			(effects
 				(font
@@ -7068,6 +7182,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "J4")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -7079,7 +7199,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "2e6644e6-5e31-44e9-83be-31e407c50048")
-		(property "Reference" "C6"
+		(property "Reference" "C26"
 			(at 186.69 117.856 0)
 			(effects
 				(font
@@ -7088,7 +7208,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "575 nF"
+		(property "Value" "220 nF"
 			(at 187.198 119.888 0)
 			(effects
 				(font
@@ -7137,6 +7257,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "C26")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -7148,7 +7274,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "2f198c28-6e53-4447-b3a3-dba54571676d")
-		(property "Reference" "#FLG03"
+		(property "Reference" "#FLG01"
 			(at 113.665 92.71 0)
 			(effects
 				(font
@@ -7203,6 +7329,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#FLG01")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -7215,7 +7347,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "306af452-5a72-4660-94b5-cee9892fc6ad")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR053"
 			(at 243.84 26.67 0)
 			(effects
 				(font
@@ -7269,6 +7401,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#PWR053")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -7281,7 +7419,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "307abcf3-7803-4611-97b5-71fa94ab4cac")
-		(property "Reference" "J6"
+		(property "Reference" "J3"
 			(at 20.32 66.04 0)
 			(effects
 				(font
@@ -7340,6 +7478,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "J3")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -7351,7 +7495,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "3251f300-9fb7-4bbe-94e7-7cc9b0ed87f8")
-		(property "Reference" "C19"
+		(property "Reference" "C4"
 			(at 40.386 131.826 90)
 			(effects
 				(font
@@ -7409,6 +7553,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "C4")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -7421,7 +7571,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "32a96fb3-2f6f-40fb-92aa-7aba6298a318")
-		(property "Reference" "#PWR036"
+		(property "Reference" "#PWR063"
 			(at 262.89 152.4 0)
 			(effects
 				(font
@@ -7475,6 +7625,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#PWR063")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -7487,7 +7643,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "34e3b853-76f6-4fdd-8ee0-e3b0c17df7a5")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR023"
 			(at 66.04 30.48 0)
 			(effects
 				(font
@@ -7541,6 +7697,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#PWR023")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -7552,7 +7714,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "3626d207-11be-463e-aca2-a08b4c8fbe9c")
-		(property "Reference" "C12"
+		(property "Reference" "C19"
 			(at 87.63 157.226 90)
 			(effects
 				(font
@@ -7610,6 +7772,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "C19")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -7621,7 +7789,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "37754673-edf7-4632-998e-dc3c7d44a31f")
-		(property "Reference" "C17"
+		(property "Reference" "C10"
 			(at 64.516 108.966 90)
 			(effects
 				(font
@@ -7676,6 +7844,12 @@
 			(project "ASK_Mod+PLL_Oscill"
 				(path "/52b79e6b-a231-4f94-a2e8-c28e87ca94a5"
 					(reference "C17")
+					(unit 1)
+				)
+			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -7745,6 +7919,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#PWR016")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -7756,7 +7936,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "3f56733c-9e80-437c-a08f-934910c18b72")
-		(property "Reference" "R9"
+		(property "Reference" "R6"
 			(at 185.42 109.474 0)
 			(effects
 				(font
@@ -7765,7 +7945,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "59.7"
+		(property "Value" "100"
 			(at 185.42 111.506 0)
 			(effects
 				(font
@@ -7814,6 +7994,84 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 238.76 146.05 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4012a329-154d-497d-af12-942431392ace")
+		(property "Reference" "#PWR042"
+			(at 238.76 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 238.76 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 238.76 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 238.76 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 238.76 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8280b423-6887-46b8-b57d-3d564b996d06")
+		)
+		(instances
+			(project "ASK_Mod+PLL_Oscill"
+				(path "/52b79e6b-a231-4f94-a2e8-c28e87ca94a5"
+					(reference "#PWR039")
+					(unit 1)
+				)
+			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#PWR042")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -7825,7 +8083,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "43d74aaf-5891-45ee-88c9-6daeb6844026")
-		(property "Reference" "C9"
+		(property "Reference" "C16"
 			(at 86.106 189.484 90)
 			(effects
 				(font
@@ -7883,6 +8141,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "C16")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -7895,7 +8159,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4714981b-252f-4651-b6b0-3e299ae48376")
-		(property "Reference" "#FLG01"
+		(property "Reference" "#FLG02"
 			(at 241.935 24.13 0)
 			(effects
 				(font
@@ -7950,6 +8214,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#FLG02")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -7961,7 +8231,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "4f58f6e7-74f6-48f3-86bc-0871a53ca19a")
-		(property "Reference" "C28"
+		(property "Reference" "C6"
 			(at 44.45 172.466 90)
 			(effects
 				(font
@@ -8019,6 +8289,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "C6")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -8030,7 +8306,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "4fb6c147-2745-42de-87ab-f8ff825a0f45")
-		(property "Reference" "C21"
+		(property "Reference" "C12"
 			(at 64.516 131.826 90)
 			(effects
 				(font
@@ -8088,6 +8364,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "C12")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -8100,7 +8382,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "51cf83a3-b4bd-4046-ae72-e728bcd2050b")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR037"
 			(at 148.59 128.27 0)
 			(effects
 				(font
@@ -8154,6 +8436,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#PWR037")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -8165,7 +8453,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "5778e8cc-21cf-417f-bd1d-2036792db8bd")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR031"
 			(at 115.57 88.9 0)
 			(effects
 				(font
@@ -8220,6 +8508,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#PWR031")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -8232,7 +8526,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5b16f005-7c86-4b88-b164-695a9b44918f")
-		(property "Reference" "J3"
+		(property "Reference" "J2"
 			(at 20.32 52.07 0)
 			(effects
 				(font
@@ -8288,6 +8582,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "J2")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -8299,7 +8599,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "5ec37cd6-2e55-4e12-a97d-cd356f620712")
-		(property "Reference" "R8"
+		(property "Reference" "R7"
 			(at 187.706 107.442 90)
 			(effects
 				(font
@@ -8308,7 +8608,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "122"
+		(property "Value" "120"
 			(at 190.246 108.204 90)
 			(effects
 				(font
@@ -8357,6 +8657,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "R7")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -8368,7 +8674,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "5f147f9d-9c1e-4f57-9419-0bce64b8ee80")
-		(property "Reference" "C8"
+		(property "Reference" "C15"
 			(at 86.36 176.276 90)
 			(effects
 				(font
@@ -8426,6 +8732,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "C15")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -8437,7 +8749,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "6304b2d6-2165-4189-9479-cffcc054715c")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR017"
 			(at 44.45 118.11 0)
 			(effects
 				(font
@@ -8488,6 +8800,12 @@
 			(project "ASK_Mod+PLL_Oscill"
 				(path "/52b79e6b-a231-4f94-a2e8-c28e87ca94a5"
 					(reference "#PWR020")
+					(unit 1)
+				)
+			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -8617,69 +8935,9 @@
 					(unit 1)
 				)
 			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 184.15 125.73 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7046ae8b-7c73-4b38-9b9f-562cce756d25")
-		(property "Reference" "#PWR011"
-			(at 184.15 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 184.15 130.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 184.15 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 184.15 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 184.15 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "b7d6f05c-9702-4220-aa50-9c530291dd33")
-		)
-		(instances
-			(project "ASK_Mod+PLL_Oscill"
-				(path "/52b79e6b-a231-4f94-a2e8-c28e87ca94a5"
-					(reference "#PWR011")
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "Y1")
 					(unit 1)
 				)
 			)
@@ -8693,8 +8951,8 @@
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(uuid "70f2ffa8-3762-43ae-ba84-6783ba973ecc")
-		(property "Reference" "H4"
+		(uuid "6db5c2e0-076f-4d02-b8be-33f8c314fdda")
+		(property "Reference" "H5"
 			(at 241.3 140.9699 0)
 			(effects
 				(font
@@ -8749,6 +9007,84 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "H5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 184.15 125.73 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7046ae8b-7c73-4b38-9b9f-562cce756d25")
+		(property "Reference" "#PWR039"
+			(at 184.15 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 184.15 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 184.15 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 184.15 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 184.15 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b7d6f05c-9702-4220-aa50-9c530291dd33")
+		)
+		(instances
+			(project "ASK_Mod+PLL_Oscill"
+				(path "/52b79e6b-a231-4f94-a2e8-c28e87ca94a5"
+					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#PWR039")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -8761,7 +9097,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "72d39819-73ee-4453-96b7-e3f9132c2e7c")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR027"
 			(at 85.09 46.99 0)
 			(effects
 				(font
@@ -8815,6 +9151,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#PWR027")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -8827,7 +9169,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7493e887-2a4e-4950-82fe-6c072e343e58")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR041"
 			(at 227.33 55.88 0)
 			(effects
 				(font
@@ -8881,6 +9223,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#PWR041")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -8893,7 +9241,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "77d9ad4f-688c-471e-b2f0-08c5a04d605b")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR033"
 			(at 123.19 39.37 0)
 			(effects
 				(font
@@ -8947,6 +9295,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#PWR033")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -8958,7 +9312,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "7ace8a54-b15d-46e3-a181-74dd45abae9b")
-		(property "Reference" "C15"
+		(property "Reference" "C2"
 			(at 40.386 108.966 90)
 			(effects
 				(font
@@ -9016,6 +9370,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "C2")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -9027,7 +9387,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "7cc75489-d86d-4a62-a2d2-d5e87ec1dfd8")
-		(property "Reference" "#PWR040"
+		(property "Reference" "#PWR07"
 			(at 21.59 72.39 0)
 			(effects
 				(font
@@ -9082,6 +9442,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#PWR07")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -9094,7 +9460,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7d61b27e-6f60-4b15-be25-6950672504a1")
-		(property "Reference" "J1"
+		(property "Reference" "J5"
 			(at 182.88 73.6599 0)
 			(effects
 				(font
@@ -9155,6 +9521,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "J5")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -9167,7 +9539,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7f9bffff-5e7b-4647-8ddd-ef64637d3f6c")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR021"
 			(at 53.34 95.25 0)
 			(effects
 				(font
@@ -9222,6 +9594,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#PWR021")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -9233,7 +9611,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "8287c892-7395-411e-9031-161337bebd3b")
-		(property "Reference" "C5"
+		(property "Reference" "C27"
 			(at 198.374 113.03 0)
 			(effects
 				(font
@@ -9242,7 +9620,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "19.3 nF"
+		(property "Value" "6.8 nF"
 			(at 198.628 116.078 0)
 			(effects
 				(font
@@ -9288,6 +9666,12 @@
 			(project "ASK_Mod+PLL_Oscill"
 				(path "/52b79e6b-a231-4f94-a2e8-c28e87ca94a5"
 					(reference "C5")
+					(unit 1)
+				)
+			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "C27")
 					(unit 1)
 				)
 			)
@@ -9382,6 +9766,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "U2")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -9393,7 +9783,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "8792142c-753d-40df-bfba-31d6d1791651")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR029"
 			(at 100.33 146.05 0)
 			(effects
 				(font
@@ -9448,6 +9838,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#PWR029")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -9460,7 +9856,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "89c1136a-43fd-40b5-a5db-3455a5ad536f")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR022"
 			(at 53.34 118.11 0)
 			(effects
 				(font
@@ -9515,6 +9911,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#PWR022")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -9526,7 +9928,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "89db2bee-6fa1-4bbf-a351-c365efa6ba66")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR028"
 			(at 99.06 182.88 0)
 			(effects
 				(font
@@ -9581,6 +9983,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#PWR028")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -9593,7 +10001,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8a52bbd8-b2e6-4c0d-963c-abeb92082a01")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR024"
 			(at 68.58 95.25 0)
 			(effects
 				(font
@@ -9647,6 +10055,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#PWR024")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -9659,7 +10073,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8a90042f-72da-4e9e-98a0-9583a04d1353")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR060"
 			(at 254 152.4 0)
 			(effects
 				(font
@@ -9713,6 +10127,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#PWR060")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -9724,7 +10144,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "90047bf9-846d-42fa-996f-02b8c41f94d8")
-		(property "Reference" "C25"
+		(property "Reference" "C7"
 			(at 53.086 135.128 90)
 			(effects
 				(font
@@ -9782,6 +10202,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "C7")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -9793,7 +10219,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "92da359a-b2d6-4b58-afd5-50b785a081ef")
-		(property "Reference" "R2"
+		(property "Reference" "R9"
 			(at 260.096 41.656 0)
 			(effects
 				(font
@@ -9851,6 +10277,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "R9")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -9863,7 +10295,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "94347223-319a-478f-aa4a-38d55123ba78")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR034"
 			(at 116.84 105.41 0)
 			(effects
 				(font
@@ -9918,6 +10350,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#PWR034")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -9929,7 +10367,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "945fa905-3bed-489e-9d3f-80a05eb64b01")
-		(property "Reference" "H3"
+		(property "Reference" "H6"
 			(at 248.92 140.9699 0)
 			(effects
 				(font
@@ -9984,6 +10422,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "H6")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -9995,7 +10439,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "989d7109-5bae-4783-9562-dfc3d1113aad")
-		(property "Reference" "C2"
+		(property "Reference" "C23"
 			(at 145.034 176.53 0)
 			(effects
 				(font
@@ -10053,6 +10497,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "C23")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -10064,7 +10514,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "9ce91256-8e8b-48ff-84ea-8d82f7af347c")
-		(property "Reference" "H1"
+		(property "Reference" "H8"
 			(at 265.43 140.9699 0)
 			(effects
 				(font
@@ -10119,6 +10569,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "H8")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -10130,7 +10586,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "9f58d76a-b7d9-4d12-be9d-f47de40612e4")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR038"
 			(at 168.91 77.47 0)
 			(effects
 				(font
@@ -10185,6 +10641,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#PWR038")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -10197,7 +10659,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9f8fd77c-5d68-4c2b-be12-906fd48a55c2")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR012"
 			(at 33.02 48.26 0)
 			(effects
 				(font
@@ -10252,6 +10714,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#PWR012")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -10264,7 +10732,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a117aab7-058a-4d28-b831-012c6d4c5b70")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR013"
 			(at 29.21 95.25 0)
 			(effects
 				(font
@@ -10319,6 +10787,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#PWR013")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -10330,7 +10804,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a12b1ae2-ffb6-4a4f-9517-039dc61ccdc7")
-		(property "Reference" "R6"
+		(property "Reference" "R1"
 			(at 117.094 70.866 0)
 			(effects
 				(font
@@ -10388,6 +10862,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "R1")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -10400,7 +10880,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a20fdcb9-fb77-47c0-b1f4-b670ada59316")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR032"
 			(at 120.65 57.15 0)
 			(effects
 				(font
@@ -10451,6 +10931,12 @@
 			(project "ASK_Mod+PLL_Oscill"
 				(path "/52b79e6b-a231-4f94-a2e8-c28e87ca94a5"
 					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -10617,6 +11103,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "U1")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -10628,7 +11120,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a2c00ec0-9ea9-424b-b1fd-d7aabdd1b37a")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR025"
 			(at 68.58 118.11 0)
 			(effects
 				(font
@@ -10682,6 +11174,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#PWR025")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -10694,7 +11192,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a7a0772e-fc32-44fb-b30a-17a7e3071f04")
-		(property "Reference" "#PWR042"
+		(property "Reference" "#PWR015"
 			(at 44.45 166.37 0)
 			(effects
 				(font
@@ -10749,6 +11247,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#PWR015")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -10761,7 +11265,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b18dbb7d-4819-4b15-a38b-547ac42e35b8")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR054"
 			(at 243.84 58.42 0)
 			(effects
 				(font
@@ -10815,6 +11319,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#PWR054")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -10826,7 +11336,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "b2a915df-7b2f-40f9-9940-10eca298d6a3")
-		(property "Reference" "C4"
+		(property "Reference" "C24"
 			(at 154.686 167.64 90)
 			(effects
 				(font
@@ -10884,6 +11394,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "C24")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -10896,7 +11412,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b9bbe27f-044c-4111-8a0a-9fee3867b6c5")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR036"
 			(at 142.24 187.96 0)
 			(effects
 				(font
@@ -10950,6 +11466,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#PWR036")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -10961,7 +11483,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "bab47fb6-5031-48bd-89c6-3abb635473fe")
-		(property "Reference" "C7"
+		(property "Reference" "C25"
 			(at 171.704 114.808 0)
 			(effects
 				(font
@@ -10970,7 +11492,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "42.3 nF"
+		(property "Value" "22 nF"
 			(at 168.91 117.094 0)
 			(effects
 				(font
@@ -11019,6 +11541,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "C25")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -11030,7 +11558,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "bca79796-54d5-407c-9557-ae03afc29ddd")
-		(property "Reference" "C3"
+		(property "Reference" "C22"
 			(at 136.398 158.496 0)
 			(effects
 				(font
@@ -11088,6 +11616,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "C22")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -11099,7 +11633,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "bd0055b5-e253-4007-bb4d-86b9bfba1db0")
-		(property "Reference" "C22"
+		(property "Reference" "C13"
 			(at 68.326 34.29 0)
 			(effects
 				(font
@@ -11157,6 +11691,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "C13")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -11168,7 +11708,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "bdb191b0-e11f-4a3a-9e34-80ef42c5522a")
-		(property "Reference" "R1"
+		(property "Reference" "R8"
 			(at 228.346 44.196 0)
 			(effects
 				(font
@@ -11226,6 +11766,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "R8")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -11237,7 +11783,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "bdc07bb9-7632-4162-a607-f270d3a8a9a0")
-		(property "Reference" "R5"
+		(property "Reference" "R3"
 			(at 124.714 70.866 0)
 			(effects
 				(font
@@ -11295,6 +11841,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "R3")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -11307,7 +11859,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bf0d481b-766d-454b-b490-a5ef6c8caf6b")
-		(property "Reference" "L3"
+		(property "Reference" "L1"
 			(at 127 148.5899 0)
 			(effects
 				(font
@@ -11365,6 +11917,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "L1")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -11377,7 +11935,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c1b88ec7-8ee5-4a49-a08f-50d9e396608e")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR020"
 			(at 55.88 138.43 0)
 			(effects
 				(font
@@ -11431,6 +11989,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#PWR020")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -11443,7 +12007,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c40b3b9c-c2db-47cd-ab2b-d128ac126ef8")
-		(property "Reference" "#PWR038"
+		(property "Reference" "#PWR055"
 			(at 246.38 152.4 0)
 			(effects
 				(font
@@ -11497,6 +12061,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#PWR055")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -11509,7 +12079,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c6aed7d4-458a-4457-91c6-46ec3a66339a")
-		(property "Reference" "L1"
+		(property "Reference" "L3"
 			(at 143.51 166.3699 0)
 			(effects
 				(font
@@ -11567,6 +12137,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "L3")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -11579,7 +12155,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cac80517-1e72-47e5-a0e6-6679b6097346")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR040"
 			(at 222.25 55.88 0)
 			(effects
 				(font
@@ -11633,6 +12209,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#PWR040")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -11644,7 +12226,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "cf4b0c29-01ef-4176-a2ab-3ef03a3b30fb")
-		(property "Reference" "C26"
+		(property "Reference" "C8"
 			(at 51.816 152.146 90)
 			(effects
 				(font
@@ -11702,6 +12284,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "C8")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -11713,7 +12301,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "d6493816-d803-4864-86ef-1838fdc19b6b")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR019"
 			(at 57.15 166.37 0)
 			(effects
 				(font
@@ -11768,6 +12356,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#PWR019")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -11779,7 +12373,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "d78c0ce3-5010-4eb4-a9c2-aff1b5911c09")
-		(property "Reference" "C14"
+		(property "Reference" "C1"
 			(at 41.656 91.948 90)
 			(effects
 				(font
@@ -11837,6 +12431,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "C1")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -11849,7 +12449,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d85edd6b-da24-4c30-be3e-5c3785a151b2")
-		(property "Reference" "#PWR034"
+		(property "Reference" "#PWR011"
 			(at 31.75 77.47 0)
 			(effects
 				(font
@@ -11904,6 +12504,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#PWR011")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -11916,7 +12522,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "db3c4c6e-2a82-4c7d-919f-6c865e12ae58")
-		(property "Reference" "J4"
+		(property "Reference" "J8"
 			(at 248.4004 118.11 0)
 			(effects
 				(font
@@ -11972,69 +12578,9 @@
 					(unit 1)
 				)
 			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 238.76 146.05 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "dcce279c-cef7-4990-a1d4-7fa44a6fbcb4")
-		(property "Reference" "#PWR039"
-			(at 238.76 152.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 238.76 151.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 238.76 146.05 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 238.76 146.05 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 238.76 146.05 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "8280b423-6887-46b8-b57d-3d564b996d06")
-		)
-		(instances
-			(project "ASK_Mod+PLL_Oscill"
-				(path "/52b79e6b-a231-4f94-a2e8-c28e87ca94a5"
-					(reference "#PWR039")
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "J8")
 					(unit 1)
 				)
 			)
@@ -12049,7 +12595,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "debec750-fad1-47ad-b7e9-959182504589")
-		(property "Reference" "C18"
+		(property "Reference" "C3"
 			(at 41.656 114.808 90)
 			(effects
 				(font
@@ -12107,6 +12653,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "C3")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -12118,7 +12670,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "e314ca6e-56ff-4764-a74a-2477d3d09eb1")
-		(property "Reference" "R7"
+		(property "Reference" "R2"
 			(at 119.634 91.186 0)
 			(effects
 				(font
@@ -12176,6 +12728,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "R2")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -12188,7 +12746,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e45e1207-72c3-4210-9e76-edd74bbd2fa8")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR062"
 			(at 259.08 53.34 0)
 			(effects
 				(font
@@ -12242,6 +12800,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#PWR062")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -12254,7 +12818,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e46d8172-634d-452a-9818-b14aec7dee10")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR059"
 			(at 257.81 124.46 0)
 			(effects
 				(font
@@ -12309,6 +12873,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#PWR059")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -12320,7 +12890,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "f4333f8b-2cba-4cb3-b607-1a378828615a")
-		(property "Reference" "C1"
+		(property "Reference" "C28"
 			(at 216.916 44.196 0)
 			(effects
 				(font
@@ -12378,6 +12948,12 @@
 					(unit 1)
 				)
 			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "C28")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -12390,7 +12966,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f8ecf353-0401-431c-9eb4-5dcd1fa4fb77")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR014"
 			(at 29.21 118.11 0)
 			(effects
 				(font
@@ -12442,6 +13018,12 @@
 			(project "ASK_Mod+PLL_Oscill"
 				(path "/52b79e6b-a231-4f94-a2e8-c28e87ca94a5"
 					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+			(project "gros_pcb_commun"
+				(path "/76074578-7479-44e4-aae5-03319eb4cd87/de70b654-bfbc-4a3e-aaea-09df0a465569"
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
