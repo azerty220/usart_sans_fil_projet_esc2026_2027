@@ -144,7 +144,8 @@ Voici un schéma de principe expliquant notre façon de tester notre PCB :
   * **Résolution :** Reprise de la soudure.
 * **Problème n° 3 – Verrouillage et dynamique du filtre de boucle :** Lors de l'observation du *N-divider* sur MUXOUT, aucun signal n'apparaissait et la fréquence chutait à 600 MHz (fréquence minimale du VCO), laissant suspecter une mauvaise dynamique de charge/décharge sur Vtune.
   * **Résolution :** Suite à l'élargissement de la bande passante du filtre de boucle (passant de 13 kHz à 21,2 kHz), la PLL se verrouille désormais correctement à 868 MHz.
-
+Changements sur le filtre de boucle :
+![Valeurs des capacités et des résistances changées pour obtenir une plus grande bande passante](images/ModASK_newconfigVtune_Cpout.png)
 #### Conclusion des tests :
 
 La puissance délivrée en entrée par la PLL étant programmable de -4 dBm jusqu’à 5 dBm (avec une précision de ± 1 dB), lorsqu’on commande notre PCB pour fournir :
