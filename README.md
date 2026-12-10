@@ -215,13 +215,19 @@ flowchart LR
 **Analyse des tests**
 L'analyse se base sur les trois de critères de validité et de performances. 
 La première chose qu'on remarque Le courant consommé est à 72mA, ce qui est cohérent avec un courant nominal typique de 70 mA sous 5V. La valeur est trouvé sur la datasheet comme indiqué ci-dessous. À 72 mA sous 5 V, la puissance dissipée au repos est d'environ 360 mW ($P = 5\text{ V} \times 0{,}072\text{ A}$). Ce point de polarisation garantit une bonne linéarité (OIP3 élevé autour de 39 dBm), ce qui est utile pour résister aux brouilleurs hors bande avant filtrage.
+
+
 <img width="407" height="267" alt="Capture d’écran 2026-12-10 à 10 05 14" src="https://github.com/user-attachments/assets/f83c62f8-2cd8-46e5-b779-05349a744c67" />
 
 On remarque ensuite une bonne sélectivité. Le filtre SAW retient en effet la bande passante étroite de 1,5 MHz. Sur le tracé dB(S(2,1)), le marqueur m2 à 900,1 MHz affiche -60,47 dB. Par rapport au pic de gain d'environ +14 dB à 868 MHz, la réjection relative à 900,1 MHz dépasse 74 dB, ce qui protège efficacement l'étage suivant contre les signaux GSM 900.
+
+
 <img width="995" height="591" alt="global" src="https://github.com/user-attachments/assets/84ea3d2c-9236-409a-8120-0c7337a243e7" />
 
 Enfin, le LNA amplifie de *14dB* de gain. Pourtant, on s'attend à un gain nominal d'environ 18,7 dB autour de 868,6 MHz en prenant en compte les pertes d'insertion typiques du filtre SAW. Les réseaux d'adaptation (L2/C6, L3/C7, couplage C2), les pertes éventuelles des composants/pistes et un léger décalage d'impédance réduisent le gain net de la chaîne à ~14 dB. On le remarque avec le marqueur m1 à 14,143 dB à 868,0 MHz sur la capture ce-dessous. 
 L'écart par rapport aux 18,7 dB attendus s'explique en principe par des pertes d'adaptation et des pertes d'insertion dans le circuit. De plus, notre référence de 18,7 dB vient d'une estimation théorique ne pare par d'éventuel écart de mesure et la non prise en compte de l'adaptation entre la LNA et le filtre. Ce disant, 14 dB reste un gain utile solide pour un étage LNA et filtre SAW.
+
+
 <img width="502" height="612" alt="local" src="https://github.com/user-attachments/assets/1ee2f5ee-c57d-494d-9e53-33d0359cf4a5" />
 
 
