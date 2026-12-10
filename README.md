@@ -313,3 +313,18 @@ Nous ajoutons aussi, sur cette nouvelle version, un solder-bridge lié à un por
 35mm x 75.5mm
 
 # Résultats et Conclusion
+
+Avec les petits pcb assemblés, nous recréons la chaîne de transmission : <br>
+
+![Visualisation Dernier PCB](images/chaine.png)
+
+![Visualisation Dernier PCB](images/montage.png)
+
+Nous plaçons un atténuateur entre l'émission et la réception, à la place du switch et de l'antenne, pour reprendre le signal qui serait émis pour simuler le signal RF reçu. L'atténuateur permet de recréer les conditions réelles en permettant de présenter une puissante descente à l'amplificateur faible bruit. <br>
+
+Nous utilisons un oscilloscope pour lire les signaux qui seraient transmis en retour à la stm. En entrée, nous envoyons en l'occurrence, une suite de bit à l'état 1. <br>
+
+Nous nous intéressons également au pcb global : <br>
+
+![avant passage au four](images/pcb.png)
+Photo du pcb, avant son passage au four
