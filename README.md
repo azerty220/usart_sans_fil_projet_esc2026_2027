@@ -232,8 +232,11 @@ L'écart par rapport aux 18,7 dB attendus s'explique en principe par des pertes 
 
 
 **Synthèse des résultats**
+
 Point fort : Réjection très élevée à 900 MHz et courant parfaitement calé.  
 Compromis : Gain ramené à ~14 dB à 868 MHz au lieu de 18,7 dB à cause des pertes du filtre SAW et des réseaux d'adaptation, avec une bande étroite qui demande de vérifier la fréquence centrale exacte par rapport à la fréquence d'usage à 868MHz.   
+
+Si un signal à 900Mhz passe à l'entrée du LNA, il peut se mélanger et créer des interférence avec le signal porteur à 868MHz. Ce facteur est à prendre en compte pour l'analyse du signal en sortie du filtre. On peut donc s'interroger sur l'emplacement du filtre. Le filtre placé en amont du LNA pourrait filtrer les signaux non désirés. 
 
 
 
