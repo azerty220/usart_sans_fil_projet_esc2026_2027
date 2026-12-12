@@ -112,7 +112,21 @@ La modulation du signal radiofréquence est réalisée par une modulation de typ
 ### 4- Vue d'ensemble du PCB
 ![Schéma PCB](images/ModASK_PCB_KiCAD.png)
 ![Vue PCB](images/ModASK_PCBr.jpeg)
-### 5- Tests du PCB
+### 5- Configuration de la PLL
+Voici le diagramme fonctionnel de notre PLL :
+![Schéma PCB](images/Fonctionnement_PLL.png)
+Nous savons qu'en entrée nous avons 26MHz. La limite pour fPFD étant de 32MHz et le but étant de maximiser la valeur de fPFD afin d'obtenir un minimum de bruit de phase : on met le Doubleur (D) et le Diviseur T à 0, le R-compteur sera lui configuré à 1. En ce qui concerne le reste de la chaîne, nous savons que nous voulons obtenir 868MHz en sortie (sur RFoutA), la fréquence du VCO étant comprise entre 2.2 et 4.4 GHz, nous devons régler le RFdiv à 1/4 afin que lorsque notre fVCO vaut 3.472GHz on obtienne bien le 868MHz. A partir de la relation suivante : 
+![Schéma PCB](images/eq_VCO.png)
+Puisque fVCO=3.472 GHz et fPFD=26MHz, on en déduit INT, FRAC et MOD qui valent respectivement 133, 7 et 13.
+Les autres choix que nous avons fait sur les registres sont les suivants : 
+- Registre 1 : le prescaler à 8/9 -> cela vient du fait que le fVCO>3GHz (d'après la datasheet la valeur maximale pour un prescaler à 4/5 est fVCO=3GHz), de plus le logiciel ADIsimPLL conseille également ce réglage
+- Registre 2 : Noise Mode en "Low Noise Mode" cela permet de réduire le bruit de phase, mais c'est aussi une contrainte puisque la datasheet impose que le mode Low Spur est utilisable uniquement pour MOD>50
+               Charge Pump Current : 5000 µA, un maximum de courant permet un minimum de bruit de phase si le filtre de boucle est dimensionné correctement
+               Digital-Lock Detect : Fractional-N, car FRAC ≠ 0
+               Charge Pump 3 states : disabled, cela empêcherait la boucle de verrouiller
+- Registre 3 : Clock Divider OFF et Clock Divider Value 0, cela ne sert qu'en Fast Lock Mode, hors nous n'utilisons pas le verrouillage rapide
+- Registre 4 : Band select clock divider : BS_CLK_DIV ≥ 208, cela provient de la datasheet, 125 kHz ≥ fBS, comme BS_CLK_DIV ≥ fPFD/125 kHz=208, on prend donc :  BS_CLK_DIV=250 
+### 6- Tests du PCB
 Voici un schéma de principe expliquant notre façon de tester notre PCB : 
 ![Schéma de principe test PCB](images/modASK_sch_test.png)
 #### Vérifications préliminaires et mise sous tension :
