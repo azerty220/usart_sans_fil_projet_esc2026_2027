@@ -265,10 +265,8 @@ L'écart par rapport aux 18,7 dB attendus s'explique en principe par des pertes 
 
 **Synthèse des résultats**
 
-Point fort : Réjection très élevée à 900 MHz et courant parfaitement calé.  
-Compromis : Gain ramené à ~14 dB à 868 MHz au lieu de 18,7 dB à cause des pertes du filtre SAW et des réseaux d'adaptation, avec une bande étroite qui demande de vérifier la fréquence centrale exacte par rapport à la fréquence d'usage à 868MHz.   
-
-Si un signal à 900Mhz passe à l'entrée du LNA, il peut se mélanger et créer des interférence avec le signal porteur à 868MHz. Ce facteur est à prendre en compte pour l'analyse du signal en sortie du filtre. On peut donc s'interroger sur l'emplacement du filtre. Le filtre placé en amont du LNA pourrait filtrer les signaux non désirés. 
+Le point fort de notre résultat est qu'il y a une forte réjection à 900 MHz et polarisation conforme.  
+La limite est que le gain ramené à ~14 dB à 868 MHz au lieu de 18,7 dB à cause des pertes du filtre SAW et des réseaux d'adaptation, avec une bande étroite qui demande de vérifier la fréquence centrale exacte par rapport à la fréquence d'usage à 868MHz. On peut remettre en question l'emplacement du filtre car si un signal à 900Mhz passe à l'entrée du LNA, il peut se mélanger et créer des interférence avec le signal porteur à 868MHz. C'est pour cela que placer le filtre SAW avant le LNA atténuerait les signaux GSM 900 en amont de l'amplification, mais pourrait dégrader nettement le facteur de bruit global (NF ≈ 3 dB au lieu de ~0,43 dB). Ce facteur est à prendre en compte pour l'analyse du signal en sortie du filtre. 
 
 
 
