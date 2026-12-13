@@ -174,21 +174,39 @@ Il est probable que la PLL délivre 1 dB de plus que celle commandée, ainsi les
 
 ## Bloc amplificateur de puissance et filtrage
 
-La sortie du modulateur est réglable en puissance entre -4dBm et 5dBm, ce qui n'est pas suffisant pour atteindre la portée voulue. 
+La sortie e la PLL est réglable en puissance entre -4dBm et 5dBm. Une première approximation nous a suggéré que la puissance n'était pas suffisante pour atteindre la portée voulue.
 
 Nous avions en stock des amplificateurs SKY66185-11, utilisés pour un projet semblable l'année précédente. Ces amplificateurs Skyworks à forte linéarité fournissent un gain supplémentaire de $36.5$ dB, sur une bande de  $851$ à $894$ MHz.
 
+Nous avons donc choisi ce composant pour amplifier le signal en sortie du modulateur.
+
+> **NB :** Une analyse plus détaillée plus tard dans le projet nous aura indiqué que la puissance avec le PA dépasse la puissance autorisée par l'ARCEP. La puissance en sortie du modulateur aurait peut-être pu suffire.
+
+En série avec l'amplificateur vient se placer un filtre de mise en forme pour restreindre le signal émis à la canalisation autorisée. Notre signal n'est pas large bande, donc nous ne nécessitons pas de couvrir toute la bande. En l'occurrence, nous avons choisi un passe-bande de type SAW avec une bande passante de 1.5MHz : le SF2425E.
+
+### Configuration des composants et schéma électrique
+
+L'amplificateur de puissance tout comme le filtre permettent de sortir sur des lignes couplées, une option que nous avons choisi d'ignorer car nous avons estimé qu'il ne serait pas utile à notre fréquence de travail, et rajouterait de la complexité inutile au circuit imprimé. Les pins concernés ne sont donc pas connectés aux pistes de signal.
+
+Pour le reste du schéma, nous avons suivi les recommandations du constructeur, notamment vis-à-vis du découplage des alimentations, la liaison des signaux (le composant est déjà adapté en entrée/sortie).
+
 ![pa_schematic.png](images/pa_schematic.png)
-
-> Bilan de puissance à faire
-
-Ce signal amplifié passe ensuite dans un filtre de mise en forme, le SF2425E.
-
 ![filtre_pa_schematic.png](images/pa_filtre_schematic.png)
 
-Premier PCB de test :
+### Réalisation du PCB
+
+- L'évacuation thermique sur l'empreinte du PA telle que donnée dans la fiche constructeur necessite des vias très petites et rapprochées, ce qui génère pas mal d"erreurs de DRC, et n'est peut-être pas réalisable par tous les fabricants de PCB.
+- A cause de l'agencement des pins de l'ampli, il a fallu traverser la piste de signal avec une piste de 3.3V, causant une rupture dans le plan de masse. Nous avons pris soin de placer ce croisement à 90° afin de minimiser la surface impactée, et au plus loin du condensateur de liaison.
+- L'utilisation de ports SMA en bord de carte nécessite de coordonner le placement du footprint par rapport aux traits de coupe du PCB (remarques de fabrication "PCB Edge"). 
 
 ![pa_layout.png](images/pa_layout.png)
+![pa_filtrage_pcb_reel.jpg](images/pa_filtrage_pcb_reel.jpg)
+
+### Tests
+
+**Tests préliminaires** : une fois le pcb soudé, nous avons procédé à des tests basique de continuité / isolation pour s'assurer qu'il n'y ait pas de court-circuit ou mauvaise connexion flagrante.
+
+**Tests en fonctionnement** : un premier test avec toute la chaîne (sans liaison sans-fil, voir [Resultats et conclusion](#résultats-et-conclusion)) a permis de confirmer que tous les composants, l'amplificateur inclus, fonctionnaient au moins partiellement. Un test du PCB amplificateur/filtre seul, notamment à l'analyseur du spectre, aurait été souhaitable, mais n'a pas été réalisé par contrainte de temps.
 
 # Switch RF et antenne
 
